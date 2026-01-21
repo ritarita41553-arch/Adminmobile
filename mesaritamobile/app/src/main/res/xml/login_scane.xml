@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MotionScene
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:motion="http://schemas.android.com/apk/res-auto">
+
+    <!-- ========== POSISI AWAL ========== -->
+    <ConstraintSet android:id="@+id/start">
+
+        <Constraint android:id="@id/imageView">
+            <PropertySet android:alpha="1.0"/>
+        </Constraint>
+
+        <Constraint android:id="@id/imageView2">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView2">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView3">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView4">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/imageView10">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/imageView19">
+            <PropertySet android:alpha="1.0"/>
+            <Transform android:translationY="0dp"/>
+        </Constraint>
+
+    </ConstraintSet>
+
+    <!-- ========== POSISI AKHIR ========== -->
+    <ConstraintSet android:id="@+id/end">
+
+        <Constraint android:id="@id/imageView">
+            <PropertySet android:alpha="1.0"/>
+        </Constraint>
+
+        <Constraint android:id="@id/imageView2">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-800dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-800dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView2">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-800dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView3">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-800dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/textView4">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-800dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/imageView10">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-800dp"/>
+        </Constraint>
+
+        <Constraint android:id="@id/imageView10">
+            <PropertySet android:alpha="0.0"/>
+            <Transform android:translationY="-1000dp"/>
+        </Constraint>
+
+    </ConstraintSet>
+
+    <!-- ========== TRANSISI ========== -->
+    <Transition
+        motion:constraintSetStart="@id/start"
+        motion:constraintSetEnd="@id/end"
+        motion:duration="400">
+
+        <OnSwipe
+            motion:dragDirection="dragUp"
+            motion:touchAnchorId="@id/motionLayout"
+            motion:touchAnchorSide="top"
+            motion:dragThreshold="0.3"
+            motion:moveWhenScrollAtTop="true"/>
+
+        <KeyFrameSet>
+
+            <KeyAttribute
+                motion:motionTarget="@id/imageView17"
+                motion:framePosition="50"
+                android:alpha="0.5"
+                android:translationY="-500dp"/>
+
+            <KeyAttribute
+                motion:motionTarget="@id/textView4"
+                motion:framePosition="40"
+                android:alpha="0.0"/>
+
+        </KeyFrameSet>
+
+    </Transition>
+
+</MotionScene>

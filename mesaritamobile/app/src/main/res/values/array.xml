@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="kelas_list">
+        <item>X RPL 1</item>
+        <item>X RPL 2</item>
+        <item>X RPL 3</item>
+        <item>XI RPL 1</item>
+        <item>XI RPL 2</item>
+        <item>XI RPL 3</item>
+        <item>XII RPL 1</item>
+        <item>XII RPL 2</item>
+
+    </string-array>
+</resources>

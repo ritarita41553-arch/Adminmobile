@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Mesaritamobile">
+        <activity
+            android:name=".RekapDetailSiswa"
+            android:exported="false" />
+        <activity
+            android:name=".RekapDetailGuru"
+            android:exported="false" />
+        <activity
+            android:name=".Rekap_Kehadiran_Guru"
+            android:exported="false" />
+        <activity
+            android:name=".DataGuru"
+            android:exported="false" />
+        <activity
+            android:name=".NotifJamKe"
+            android:exported="false" />
+        <activity
+            android:name=".RiwayatKehadiranSiswa"
+            android:exported="false" />
+        <activity
+            android:name=".StatistikKehadiran"
+            android:exported="false" />
+        <activity
+            android:name=".RekapKehadiranSiswa"
+            android:exported="false" />
+        <activity
+            android:name=".NotifikasiSemua"
+            android:exported="false" />
+        <activity
+            android:name=".TotalSiswa"
+            android:exported="false" />
+        <activity
+            android:name=".TotalGuru"
+            android:exported="false" />
+        <activity
+            android:name=".TambahDataSiswa"
+            android:exported="false" />
+        <activity
+            android:name=".EditDataSiswa"
+            android:exported="false" />
+        <activity
+            android:name=".EditGuru"
+            android:exported="false" />
+        <activity
+            android:name=".TambahGuru"
+            android:exported="false" />
+        <activity
+            android:name=".TotalJurusan"
+            android:exported="false" />
+        <activity
+            android:name=".TotalKelas"
+            android:exported="false" />
+        <activity
+            android:name=".RiwayatKehadiranGuru"
+            android:exported="false" />
+        <activity
+            android:name=".Dashboard"
+            android:exported="false" />
+        <activity
+            android:name=".LoginLanjut"
+            android:exported="false" />
+        <activity
+            android:name=".LoginAwal"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

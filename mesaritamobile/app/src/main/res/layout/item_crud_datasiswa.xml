@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="58dp"
+    android:layout_marginTop="3dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingHorizontal="12dp"
+    android:background="@drawable/rectangle_68">
+
+    <!-- No -->
+    <TextView
+        android:id="@+id/tvNo"
+        android:layout_width="20dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textColor="#090909" />
+
+    <!-- Nama -->
+    <TextView
+        android:id="@+id/tvNama"
+        android:layout_width="50dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="Siswa1"
+        android:textColor="#090909" />
+
+    <!-- NISN -->
+    <TextView
+        android:id="@+id/tvNisn"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="2dp"
+        android:text="0066779876"
+        android:textColor="#090909" />
+
+    <!-- Kelas -->
+    <TextView
+        android:id="@+id/tvKelas"
+        android:layout_width="18dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="5dp"
+        android:text="XII"
+        android:textColor="#090909" />
+
+    <!-- Jurusan -->
+    <TextView
+        android:id="@+id/tvJurusan"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="15dp"
+        android:text="RPL"
+        android:textColor="#090909" />
+
+    <!-- JK -->
+    <TextView
+        android:id="@+id/tvJk"
+        android:layout_width="12dp"
+        android:layout_height="wrap_content"
+        android:text="P"
+        android:textColor="#090909" />
+
+    <!-- Aksi -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_marginStart="50dp"
+        android:orientation="vertical"
+        android:gravity="center">
+
+        <!-- Edit -->
+        <LinearLayout
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@android:color/transparent"
+                android:tint="#070707"
+                android:src="@drawable/edit" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="Edit"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#0F0F0F" />
+        </LinearLayout>
+
+        <!-- Hapus -->
+        <LinearLayout
+            android:id="@+id/btnHapus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageButton
+                android:layout_width="10dp"
+                android:layout_height="6dp"
+                android:background="@android:color/transparent"
+                android:src="@drawable/delete" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="Hapus"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:textColor="#F21010" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
